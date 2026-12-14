@@ -1,0 +1,6 @@
+sample,group,analyte,reading,scale
+01, west ,mass,1200,ug/L
+02,WEST,mass,1.2,mg/L
+03,east,mass,ND,mg/L
+04,EAST,mass,0,mg/L
+05,south,mass,3,unknown

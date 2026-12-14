@@ -1,0 +1,67 @@
+{
+  "files": [
+    "example/data.csv"
+  ],
+  "fields": [
+    "analyte",
+    "reading",
+    "scale"
+  ],
+  "key": [
+    "group",
+    "analyte"
+  ],
+  "upper": [
+    "group"
+  ],
+  "metrics": {
+    "mass": {
+      "target": "mg/L",
+      "min": "0",
+      "max": "10",
+      "lt": true,
+      "nd": [
+        "ND"
+      ],
+      "missing": [
+        "",
+        "NA"
+      ]
+    }
+  },
+  "units": [
+    [
+      "mass",
+      "ug/L",
+      "mg/L",
+      "0.001",
+      "0"
+    ],
+    [
+      "mass",
+      "mg/L",
+      "mg/L",
+      "1",
+      "0"
+    ]
+  ],
+  "evidence": "Synthetic example only. Group and analyte identify one estimate. Range 0 to 10 mg/L inclusive.",
+  "case_id": "demo",
+  "sources": [
+    "README.md"
+  ],
+  "layout": {
+    "ids": [
+      "sample"
+    ],
+    "columns": [
+      "sample",
+      "group",
+      "analyte",
+      "reading",
+      "scale",
+      "status",
+      "action"
+    ]
+  }
+}
